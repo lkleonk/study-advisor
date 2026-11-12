@@ -31,6 +31,28 @@ def test_catalogue_uses_shared_courses_degree_mappings_and_semester_files():
     assert COURSES_PATH.exists()
 
 
+def test_cancelled_offerings_reach_the_registry_but_not_the_agent():
+    from app.domain.course_offerings import build_course_lookup_tree, get_course_bucket
+
+    cancelled = {"Softwareprojekt: Mobilkommunikation", "Softwareprojekt: Coding IxD"}
+    registry = project_offerings(MSC, include_cancelled=True)["wise26-27"]
+    listed = {course["title"]: course for area in registry.values() for courses in area.values() for course in courses}
+    assert cancelled <= set(listed)
+    assert all(listed[title].get("cancelled") is True for title in cancelled)
+
+    agent_titles = {
+        course["title"]
+        for area in project_offerings(MSC)["wise26-27"].values()
+        for courses in area.values()
+        for course in courses
+    }
+    assert not cancelled & agent_titles
+    assert not any(title in build_course_lookup_tree(MSC) for title in cancelled)
+    for area in project_offerings(MSC)["wise26-27"]:
+        bucket = get_course_bucket(MSC, f"wise26-27/{area}/swp")
+        assert bucket is None or not cancelled & {course["title"] for course in bucket["courses"]}
+
+
 def test_real_catalogue_is_valid():
     validate_course_catalog()
 

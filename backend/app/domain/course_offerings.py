@@ -24,7 +24,9 @@ from app.domain.catalog_data import (
 LOOKUP_KEY_SEPARATOR = "/"
 VALID_COURSE_TYPES = {"vl", "swp", "praktikum", "seminar"}
 REQUIRED_OFFERING_FIELDS = {"course_id", "type", "lp", "first_sessions", "url"}
-OPTIONAL_OFFERING_FIELDS = {"uebungen", "uebung_url"}
+# cancelled: true marks an offering the VV lists as cancelled ("abgesagt"). It stays
+# in the Course Registry with a badge but is hidden from the agent's course lookup.
+OPTIONAL_OFFERING_FIELDS = {"uebungen", "uebung_url", "cancelled"}
 # Sessions are first appointments, never the full timetable. Each one is
 # {"date": "YYYY-MM-DD", "start": "HH:MM", "end": "HH:MM", "room": "..."}; date is
 # required, start/end come as a pair, room is optional. The weekday is derived.
@@ -310,6 +312,8 @@ def validate_course_catalog() -> None:
                     raise ValueError(f"{label}.uebung_url is only allowed on lectures (type 'vl').")
                 if offering["uebung_url"] is not None and not isinstance(offering["uebung_url"], str):
                     raise ValueError(f"{label}.uebung_url must be a string or null.")
+            if "cancelled" in offering and offering["cancelled"] is not True:
+                raise ValueError(f"{label}.cancelled must be true when present; omit it otherwise.")
             identity = (semester, offering["type"], course_id)
             if identity in seen_entries:
                 raise ValueError(f"{label} duplicates {identity}.")
@@ -368,18 +372,25 @@ def _degree_placements(degree_id: str, course_id: str) -> list[dict[str, Any]]:
     return []
 
 
-def project_offerings(degree_id: str) -> dict[str, Any]:
-    return _project_offerings_cached(degree_id)
+def project_offerings(degree_id: str, *, include_cancelled: bool = False) -> dict[str, Any]:
+    """Build the semester -> area -> course_type tree for one degree.
+
+    Cancelled offerings are left out by default, so the agent's course lookup never
+    sees them; only the Course Registry asks for them (shown with a badge).
+    """
+    return _project_offerings_cached(degree_id, include_cancelled)
 
 
-@lru_cache(maxsize=16)
-def _project_offerings_cached(degree_id: str) -> dict[str, Any]:
+@lru_cache(maxsize=32)
+def _project_offerings_cached(degree_id: str, include_cancelled: bool) -> dict[str, Any]:
     from app.domain.degrees import get_degree
 
     degree = get_degree(degree_id)
     modules = module_entries_by_id(degree_id)
     tree: dict[str, Any] = {}
     for offering in load_course_entries():
+        if offering.get("cancelled") and not include_cancelled:
+            continue
         for placement in _degree_placements(degree_id, offering["course_id"]):
             module = modules[placement["module_id"]]
             area = placement.get("area", module.get("area"))
@@ -396,6 +407,8 @@ def _project_offerings_cached(degree_id: str) -> dict[str, Any]:
             }
             if placement.get("is_bachelor_module") or module.get("is_bachelor_module"):
                 course["is_bachelor_module"] = True
+            if offering.get("cancelled"):
+                course["cancelled"] = True
             bucket = tree.setdefault(offering["semester"], {}).setdefault(area, {}).setdefault(offering["type"], [])
             bucket.append(course)
     return tree

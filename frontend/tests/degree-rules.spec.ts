@@ -264,14 +264,18 @@ test("read the overview, browse topics, search globally, and copy the full rules
     }),
   ).toBeVisible();
 
-  await page.getByRole("button", { name: "All topics", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "All topics", exact: true }),
+  ).toHaveCount(0);
   await page.getByRole("button", { name: "Expand all", exact: true }).click();
-  for (const entry of catalogue.sections)
-    for (const rule of entry.items)
-      await expect(page.getByText(rule.text, { exact: true })).toBeVisible();
+  for (const text of [
+    "The whole-plan seminar limit includes Wahlbereich.",
+    "New catalogue topics remain accessible.",
+  ])
+    await expect(page.getByText(text, { exact: true })).toBeVisible();
   await page.getByRole("button", { name: "Collapse all", exact: true }).click();
   await expect(
-    page.getByText("Register separately for the examination."),
+    page.getByText("New catalogue topics remain accessible."),
   ).not.toBeVisible();
 });
 

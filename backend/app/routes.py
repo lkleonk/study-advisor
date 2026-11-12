@@ -162,7 +162,8 @@ async def read_course_offerings(degree: str = DEFAULT_DEGREE_ID):
     _ensure_known_degree(degree)
     degree_definition = get_degree(degree)
     semesters = []
-    for semester_id, areas in project_offerings(degree).items():
+    # The registry also lists cancelled offerings (with a badge); the agent lookup does not.
+    for semester_id, areas in project_offerings(degree, include_cancelled=True).items():
         rendered_areas = []
         for area_id, course_types in areas.items():
             rendered_types = []

@@ -36,6 +36,7 @@ the project's `frontend/` directory.
 - `Course Registry`: read-only, locally filterable rendering of the selected
   degree's `GET /api/course-offerings` projection. It lists only courses present
   in the local semester-offering data and does not consume the request allowance.
+  Cancelled offerings keep their card with a red "Cancelled" badge.
   Its source caveat is compact secondary text; data loads automatically, with a
   retry action shown only after an error. Each card lists the first appointment
   of each weekly lecture slot (max four) and, for lectures, the Übung groups: one
@@ -51,8 +52,8 @@ Choosing modules, Exams & thesis, and Recognition & abroad, shown as tabs
 attached to the rule list they control. Tabs show only the group name, no
 section count. Section IDs choose presentation groups
 only; all numerical values and rule text come from the API. New section IDs fall
-back to Choosing modules, and All topics exposes every section under group
-headings. This is navigation, not another source of degree-validation logic.
+back to Choosing modules. On desktop exactly one topic tab is shown at a time
+(there is no "All topics" view; search covers every topic). This is navigation, not another source of degree-validation logic.
 Below the `md` breakpoint there are no tabs and no topic picker: the panel always
 lists every section under the same group headings (decided via `useMediaQuery`,
 so the selected desktop tab does not filter the phone list). The topic count

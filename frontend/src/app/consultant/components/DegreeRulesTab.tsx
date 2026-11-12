@@ -444,18 +444,6 @@ function DegreeRulesForDegree({ degreeId }: { degreeId: string }) {
                     ml: { md: "auto" },
                   }}
                 >
-                  {group !== "all" && (
-                    <Button
-                      size="small"
-                      sx={{ display: { xs: "none", md: "inline-flex" } }}
-                      onClick={() => {
-                        setGroup("all");
-                        setQuery("");
-                      }}
-                    >
-                      All topics
-                    </Button>
-                  )}
                   {!searching && visibleSections.length > 0 && (
                     <Button
                       size="small"

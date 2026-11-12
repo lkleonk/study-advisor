@@ -75,7 +75,8 @@ These must never consume quota or invoke the LLM:
   course offerings for the Course Registry tab. It joins the canonical course,
   degree-mapping, and semester-offering layers in the domain model; the route
   never exposes raw source files or requires LangGraph, a session, an LLM, or
-  quota consumption.
+  quota consumption. It also lists cancelled offerings with `cancelled: true`;
+  the agent's course lookup leaves them out entirely.
 - `GET /api/usage` returns the current client-IP user-action allowance, UTC reset
   time, the shared service-wide allowance under `service`, the configured session
   inactivity TTL, and whether diagnostic WizardFlow tracing is enabled. The

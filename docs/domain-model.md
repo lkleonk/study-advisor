@@ -181,6 +181,10 @@ Cross-file invariants, enforced at load time by
     event numbers, module codes, lecturers, or times. Used in chat context only,
     not shown on cards.
   - Event numbers and lecturers are not stored; the VV `url` covers them.
+- `cancelled: true` (optional, omit otherwise) marks an offering the VV lists as
+  cancelled ("abgesagt"). `project_offerings()` drops it by default, so the agent's
+  lookup tree, buckets, and chat context never see it; only the Course Registry
+  endpoint asks for `include_cancelled=True` and shows a "Cancelled" badge.
 - `AREA_NOTES` in `course_offerings.py` holds an optional note shown once under an
   area heading (e.g. the B.Sc. Informatik free-elective caveat).
 

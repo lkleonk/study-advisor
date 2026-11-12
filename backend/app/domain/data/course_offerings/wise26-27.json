@@ -29,7 +29,8 @@
           "room": "T9/K63 Hardwarepraktikum (Takustr. 9)"
         }
       ],
-      "url": "https://www.fu-berlin.de/vv/de/lv/1117210?sm=1039762"
+      "url": "https://www.fu-berlin.de/vv/de/lv/1117210?sm=1039762",
+      "cancelled": true
     },
     {
       "course_id": "softwareprojekt_semantische_technologien",
@@ -50,7 +51,8 @@
       "type": "swp",
       "lp": null,
       "first_sessions": [],
-      "url": "https://www.fu-berlin.de/vv/de/lv/1117316?sm=1039762"
+      "url": "https://www.fu-berlin.de/vv/de/lv/1117316?sm=1039762",
+      "cancelled": true
     },
     {
       "course_id": "softwareprojekt_amos_projekt",

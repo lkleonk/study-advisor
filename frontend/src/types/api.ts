@@ -182,6 +182,8 @@ export type CourseOfferingItem = {
   credit_note?: string | null;
   url?: string | null;
   is_bachelor_module?: boolean | null;
+  /** Cancelled ("abgesagt") in the VV: shown with a badge, never given to the agent. */
+  cancelled?: boolean | null;
 };
 
 export type CourseOfferingType = {

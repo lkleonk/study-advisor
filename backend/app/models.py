@@ -51,6 +51,7 @@ class CourseOfferingItem(BaseModel):
     credit_note: str | None = None
     url: str | None = None
     is_bachelor_module: bool | None = None
+    cancelled: bool | None = None
 
 
 class CourseOfferingType(BaseModel):

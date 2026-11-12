@@ -370,6 +370,7 @@ export function CourseRegistryTab() {
                                     >
                                       <Typography variant="h3" sx={{ fontSize: "1.15rem" }}>{course.title}</Typography>
                                       <Stack direction="row" spacing={0.75} sx={{ flexWrap: "wrap", alignItems: "center" }}>
+                                        {course.cancelled && <Chip label="Cancelled" size="small" color="error" />}
                                         <Chip label={courseType.label} size="small" />
                                         {course.is_bachelor_module && <Chip label="Bachelor module" size="small" variant="outlined" />}
                                         {course.url && (
