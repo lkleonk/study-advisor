@@ -108,6 +108,24 @@ AREA_LABELS = {
         "atmospheric_sciences": "Specialisation: Atmospheric Sciences",
         "specialisation_shared": "Specialisation: all areas",
     },
+    "bsc_chemie": {
+        "anorganische_chemie": "Anorganische Chemie",
+        "organische_chemie": "Organische Chemie",
+        "synthesechemie": "Synthesechemie",
+        "physikalische_chemie": "Physikalische und Theoretische Chemie",
+        "mathematik_physik": "Mathematik und Physik",
+        "wahlpflicht": "Compulsory-elective (Wahlpflicht)",
+        "abv": "ABV",
+    },
+    "msc_chemie": {
+        "wahlpflicht_anorganisch": "Wahlpflicht: Anorganische Chemie",
+        "wahlpflicht_organisch": "Wahlpflicht: Organische Chemie",
+        "wahlpflicht_physikalisch": "Wahlpflicht: Physikalische und Theoretische Chemie",
+        "wahlpflicht_uebergreifend": "Wahlpflicht: cross-topic",
+        "projekt": "Research projects (Projektbereich)",
+        "spezialisierung": "Specialisation (Spezialisierungsbereich)",
+        "wahlbereich": "Elective area (Wahlbereich)",
+    },
 }
 
 

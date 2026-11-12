@@ -37,6 +37,12 @@ const FALLBACK_DEGREES: DegreeInfo[] = [
     plan_validation_enabled: false,
   },
   {
+    id: "bsc_chemie",
+    display_name: "B.Sc. Chemie",
+    regulation: "2024 Studien- und Pruefungsordnung (FU-Mitteilungen 17/2024), amended 2026 (13/2026)",
+    plan_validation_enabled: false,
+  },
+  {
     id: DEFAULT_DEGREE_ID,
     display_name: "M.Sc. Informatik",
     regulation: "2014 Studien- und Pruefungsordnung",
@@ -59,6 +65,12 @@ const FALLBACK_DEGREES: DegreeInfo[] = [
     id: "msc_physik",
     display_name: "M.Sc. Physik",
     regulation: "2024 Studien- und Pruefungsordnung (FU-Mitteilungen 12/2024)",
+    plan_validation_enabled: false,
+  },
+  {
+    id: "msc_chemie",
+    display_name: "M.Sc. Chemie",
+    regulation: "2024 Studien- und Pruefungsordnung (FU-Mitteilungen 17/2024), amended 2026 (13/2026)",
     plan_validation_enabled: false,
   },
 ];

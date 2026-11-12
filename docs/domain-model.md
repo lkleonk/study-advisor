@@ -15,8 +15,19 @@ FU-Mitteilungen 18/2021), `bsc_informatik` (B.Sc. Informatik,
 FU-Mitteilungen 23/2023), `bsc_physik` (B.Sc. Physik Monobachelor,
 FU-Mitteilungen 12/2024), `msc_physik` (M.Sc. Physik, FU-Mitteilungen
 12/2024), `bsc_bioinformatik` (B.Sc. Bioinformatik, FU-Mitteilungen
-34/2023), and `msc_computational_sciences` (M.Sc. Computational Sciences,
-FU-Mitteilungen 21/2025, amended 27/2026). Both Physik degrees have a rules catalogue, module list, and SoSe 2026 /
+34/2023), `msc_computational_sciences` (M.Sc. Computational Sciences,
+FU-Mitteilungen 21/2025, amended 27/2026), and `bsc_chemie` / `msc_chemie`
+(B.Sc. and M.Sc. Chemie, both FU-Mitteilungen 17/2024, amended 13/2026). Both
+Chemie degrees have a rules catalogue and module list but no course offerings
+and no plan validation; their `offering_credits` are empty, so the Course
+Registry shows no semesters. The 2026 amendment replaced "Grundlagen der
+Radiochemie" with "Radiochemie: Grundlagen und moderne Anwendungen" plus
+"Radiochemisches Praktikum"; the module lists follow the amended text. The
+M.Sc. areas are the three Wahlpflicht topic areas plus `wahlpflicht_uebergreifend`,
+`projekt`, `spezialisierung`, and `wahlbereich`; specialisation modules listed
+under two topic areas (for example Naturwissenschaftliche Messdatenerfassung)
+are one module. Chemistry courses already curated for Computational Sciences
+(Quantenchemie, Molekülspektroskopie, ...) are reused. Both Physik degrees have a rules catalogue, module list, and SoSe 2026 /
 WiSe 2026/27 offerings, without plan validation. B.Sc. Bioinformatik is a joint
 FU/Charité programme; its areas follow the regulation's three study areas
 (`informatik`, `mathematik_statistik`, `biologie_chemie`) plus `wahlbereich` and

@@ -99,10 +99,12 @@ def test_degrees_endpoint_lists_bachelor_before_master():
         "bsc_informatik",
         "bsc_bioinformatik",
         "bsc_physik",
+        "bsc_chemie",
         "msc_informatik",
         "msc_data_science",
         "msc_computational_sciences",
         "msc_physik",
+        "msc_chemie",
     ]
 
 
@@ -118,6 +120,8 @@ def test_only_msc_informatik_has_plan_validation():
         "msc_physik": False,
         "bsc_bioinformatik": False,
         "msc_computational_sciences": False,
+        "bsc_chemie": False,
+        "msc_chemie": False,
     }
 
 

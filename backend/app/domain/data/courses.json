@@ -2456,5 +2456,455 @@
     "name": "Moleküldynamik",
     "lp": null,
     "aliases": []
+  },
+  {
+    "id": "allgemeine_und_anorganische_chemie",
+    "name": "Allgemeine und Anorganische Chemie",
+    "lp": 8,
+    "aliases": []
+  },
+  {
+    "id": "praktikum_allgemeine_und_anorganische_chemie",
+    "name": "Praktikum Allgemeine und Anorganische Chemie",
+    "lp": 10,
+    "aliases": []
+  },
+  {
+    "id": "chemie_der_metalle",
+    "name": "Chemie der Metalle",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "chemie_der_nichtmetalle",
+    "name": "Chemie der Nichtmetalle",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_anorganische_molekuel_und_festkoerperchemie",
+    "name": "Moderne Anorganische Molekül- und Festkörperchemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "grundlagen_der_organischen_chemie",
+    "name": "Grundlagen der Organischen Chemie",
+    "lp": 7,
+    "aliases": []
+  },
+  {
+    "id": "reaktionsmechanismen_der_organischen_chemie",
+    "name": "Reaktionsmechanismen der Organischen Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "organisch_chemisches_grundpraktikum",
+    "name": "Organisch-Chemisches Grundpraktikum",
+    "lp": 12,
+    "aliases": []
+  },
+  {
+    "id": "organische_synthesechemie_und_syntheseplanung",
+    "name": "Organische Synthesechemie und Syntheseplanung",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "praktikum_anorganische_und_organische_synthesechemie",
+    "name": "Praktikum Anorganische und Organische Synthesechemie",
+    "lp": 14,
+    "aliases": []
+  },
+  {
+    "id": "chemische_thermodynamik",
+    "name": "Chemische Thermodynamik",
+    "lp": 6,
+    "aliases": []
+  },
+  {
+    "id": "physikalisch_chemisches_grundpraktikum",
+    "name": "Physikalisch-Chemisches Grundpraktikum",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "chemische_kinetik",
+    "name": "Chemische Kinetik",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "physikalisch_chemisches_fortgeschrittenen_praktikum",
+    "name": "Physikalisch-Chemisches Fortgeschrittenen-Praktikum",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "grundlagen_der_mathematik_fuer_das_fach_chemie",
+    "name": "Grundlagen der Mathematik für das Fach Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "aufbaukurs_mathematik_fuer_das_fach_chemie",
+    "name": "Aufbaukurs Mathematik für das Fach Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "physik_fuer_die_faecher_chemie_und_biochemie",
+    "name": "Physik für die Fächer Chemie und Biochemie",
+    "lp": 8,
+    "aliases": []
+  },
+  {
+    "id": "radiochemie_grundlagen_und_moderne_anwendungen",
+    "name": "Radiochemie: Grundlagen und moderne Anwendungen",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "radiochemisches_praktikum",
+    "name": "Radiochemisches Praktikum",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "bioorganische_chemie",
+    "name": "Bioorganische Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "introduction_to_macromolecular_chemistry",
+    "name": "Introduction to Macromolecular Chemistry",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "elektrochemie",
+    "name": "Elektrochemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "grundlagen_der_biochemie",
+    "name": "Grundlagen der Biochemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "naturwissenschaftliche_messdatenerfassung",
+    "name": "Naturwissenschaftliche Messdatenerfassung",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "nachhaltigkeit_in_der_chemie",
+    "name": "Nachhaltigkeit in der Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "professionelle_naturwissenschaftliche_praesentationstechniken",
+    "name": "Professionelle naturwissenschaftliche Präsentationstechniken",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "berufsfeldorientierung",
+    "name": "Berufsfeldorientierung",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "koordinationschemie",
+    "name": "Koordinationschemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "organometallchemie",
+    "name": "Organometallchemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_methoden_der_strukturbestimmung",
+    "name": "Moderne Methoden der Strukturbestimmung",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "fortgeschrittene_synthesemethoden",
+    "name": "Fortgeschrittene Synthesemethoden",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "physikalisch_organische_chemie",
+    "name": "Physikalisch-Organische Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "stereoselektive_synthese",
+    "name": "Stereoselektive Synthese",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "naturstoffchemie_und_fortgeschrittene_bioorganische_chemie",
+    "name": "Naturstoffchemie und fortgeschrittene Bioorganische Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "festkoerper_und_grenzflaechen",
+    "name": "Festkörper und Grenzflächen",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "statistische_thermodynamik",
+    "name": "Statistische Thermodynamik",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_methoden_der_spektroskopie",
+    "name": "Moderne Methoden der Spektroskopie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "wissenschaftliche_vortraege_und_praesentationen_im_fach_chemie",
+    "name": "Wissenschaftliche Vorträge und Präsentationen im Fach Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "lehren_im_fach_chemie",
+    "name": "Lehren im Fach Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_anorganische_chemie_a",
+    "name": "Forschungsprojekt in der Anorganischen Chemie A",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_organische_chemie_a",
+    "name": "Forschungsprojekt in der Organischen Chemie A",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_physikalische_oder_theoretische_chemie_a",
+    "name": "Forschungsprojekt in der Physikalischen oder Theoretischen Chemie A",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_anorganische_chemie_b",
+    "name": "Forschungsprojekt in der Anorganischen Chemie B",
+    "lp": 10,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_organische_chemie_b",
+    "name": "Forschungsprojekt in der Organischen Chemie B",
+    "lp": 10,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_physikalische_oder_theoretische_chemie_b",
+    "name": "Forschungsprojekt in der Physikalischen oder Theoretischen Chemie B",
+    "lp": 10,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_anorganische_chemie_c",
+    "name": "Forschungsprojekt in der Anorganischen Chemie C",
+    "lp": 15,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_organische_chemie_c",
+    "name": "Forschungsprojekt in der Organischen Chemie C",
+    "lp": 15,
+    "aliases": []
+  },
+  {
+    "id": "forschungsprojekt_physikalische_oder_theoretische_chemie_c",
+    "name": "Forschungsprojekt in der Physikalischen oder Theoretischen Chemie C",
+    "lp": 15,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierungsprojekt_a",
+    "name": "Spezialisierungsprojekt A",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierungsprojekt_b",
+    "name": "Spezialisierungsprojekt B",
+    "lp": 10,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierungsprojekt_c",
+    "name": "Spezialisierungsprojekt C",
+    "lp": 15,
+    "aliases": []
+  },
+  {
+    "id": "instrumentelle_analytik_zur_strukturaufklaerung_in_der_organischen_chemie",
+    "name": "Instrumentelle Analytik zur Strukturaufklärung in der Organischen Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "digitale_signalprozessierung_fuer_naturwissenschaftler",
+    "name": "Digitale Signalprozessierung für Naturwissenschaftler",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "magnetische_resonanzspektroskopie",
+    "name": "Magnetische Resonanzspektroskopie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "angewandte_radiochemie_und_strahlenschutzkurs",
+    "name": "Angewandte Radiochemie und Strahlenschutzkurs",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "anorganische_und_organische_fluorchemie",
+    "name": "Anorganische und Organische Fluorchemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_aspekte_der_nichtmetallchemie",
+    "name": "Moderne Aspekte der Nichtmetallchemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "aktuelle_themen_der_biochemie",
+    "name": "Aktuelle Themen der Biochemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "advanced_biochemistry_a",
+    "name": "Advanced Biochemistry A - Current Topics in Nucleic Acid and Protein Biology",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "advanced_biochemistry_b",
+    "name": "Advanced Biochemistry B - Current Topics in the Biology of Cellular Membranes and Signal Transduction",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "advanced_macromolecular_chemistry",
+    "name": "Advanced Macromolecular Chemistry",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "totalsynthesen_und_syntheseplanung",
+    "name": "Totalsynthesen und Syntheseplanung",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "supramolekulare_chemie",
+    "name": "Supramolekulare Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "homogene_uebergangsmetallkatalyse",
+    "name": "Homogene Übergangsmetallkatalyse",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "systems_chemistry",
+    "name": "Systems Chemistry",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "chemische_prozesse_an_oberflaechen_und_grenzflaechen",
+    "name": "Chemische Prozesse an Oberflächen und Grenzflächen",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "angewandte_elektrochemie",
+    "name": "Angewandte Elektrochemie: Batterien, Elektrokatalyse und andere Anwendungen",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "angewandte_physikalische_chemie",
+    "name": "Angewandte Physikalische Chemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "einfuehrung_in_die_relativistische_quantenchemie",
+    "name": "Einführung in die Relativistische Quantenchemie",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "molekulardynamik_komplexer_systeme",
+    "name": "Molekulardynamik komplexer Systeme",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "physics_and_chemistry_of_sustainability_a",
+    "name": "Physics and Chemistry of Sustainability A",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "physics_and_chemistry_of_sustainability_b",
+    "name": "Physics and Chemistry of Sustainability B",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_aspekte_der_chemie_a",
+    "name": "Moderne Aspekte der Chemie A",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_aspekte_der_chemie_b",
+    "name": "Moderne Aspekte der Chemie B",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "moderne_aspekte_der_chemie_c",
+    "name": "Moderne Aspekte der Chemie C",
+    "lp": 5,
+    "aliases": []
   }
 ]
