@@ -109,6 +109,10 @@ is the picker order: bachelor before master), add its
 area labels to `AREA_LABELS` in `course_offerings.py`, add it to
 `FALLBACK_DEGREES` in the frontend `DegreeContext`, and add focused tests. The
 API, frontend picker, and course-offering validation pick it up from the registry.
+The Degree Rules overview shows one card per fixed-LP item in `overall-structure`
+(ranges are skipped), so these items must add up to the total (180 bachelor,
+120 master); group flexible ranged areas into one fixed item, as `msc_chemie`
+does with its 55 LP. `test_overview_cards_add_up_to_degree_total` enforces this.
 
 ## Course-offering data
 

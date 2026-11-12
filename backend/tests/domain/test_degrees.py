@@ -149,3 +149,27 @@ def test_create_session_returns_degree():
     assert default_response.json()["degree"] == DEFAULT_DEGREE_ID
     assert explicit_response.status_code == 200
     assert explicit_response.json()["degree"] == "msc_informatik"
+
+
+# Mirrors degreeOverview() in frontend/src/app/consultant/components/degreeRulesPresentation.ts:
+# the Degree Rules overview shows one card per fixed-LP item, and the cards must add up to the total.
+OVERVIEW_ALLOCATION_IDS = ("informatics-area", "application-area", "wahlbereich", "masterarbeit")
+
+
+def _fixed_lp(item):
+    return item.unit == "LP" and item.minimum is not None and item.minimum == item.maximum
+
+
+@pytest.mark.parametrize("degree", list_degrees(), ids=lambda degree: degree.id)
+def test_overview_cards_add_up_to_degree_total(degree):
+    sections = {section.id: section for section in degree.get_program_rules().sections}
+    overall = sections["overall-structure"]
+    total = next(item for item in overall.items if _fixed_lp(item) and "total" in item.label.lower())
+    allocations = [sections.get(section_id) for section_id in OVERVIEW_ALLOCATION_IDS]
+    if all(section and any(_fixed_lp(item) for item in section.items) for section in allocations):
+        cards = [next(item for item in section.items if _fixed_lp(item)).minimum for section in allocations]
+    else:
+        cards = [item.minimum for item in overall.items if _fixed_lp(item) and item is not total]
+
+    assert total.minimum == (180 if degree.id.startswith("bsc_") else 120)
+    assert sum(cards) == total.minimum

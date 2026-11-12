@@ -108,6 +108,16 @@ def get_program_rules() -> ProgramRulesCatalogue:
                 items=[
                     ProgramRuleItem(label="Total degree volume", text="120 LP total.", minimum=120, maximum=120, unit="LP"),
                     ProgramRuleItem(label="Wahlpflichtbereich", text="35 LP of compulsory-elective modules.", minimum=35, maximum=35, unit="LP"),
+                    ProgramRuleItem(
+                        label="Projekt-, Spezialisierungs- und Wahlbereich",
+                        text=(
+                            "55 LP in total, split flexibly: 20 to 30 LP Projektbereich, 5 to 20 LP "
+                            "Spezialisierungsbereich, and 15 to 20 LP Wahlbereich."
+                        ),
+                        minimum=55,
+                        maximum=55,
+                        unit="LP",
+                    ),
                     ProgramRuleItem(label="Projektbereich", text="20 to 30 LP of supervised research projects.", minimum=20, maximum=30, unit="LP"),
                     ProgramRuleItem(label="Spezialisierungsbereich", text="5 to 20 LP of specialisation modules.", minimum=5, maximum=20, unit="LP"),
                     ProgramRuleItem(label="Wahlbereich", text="15 to 20 LP of elective modules.", minimum=15, maximum=20, unit="LP"),
