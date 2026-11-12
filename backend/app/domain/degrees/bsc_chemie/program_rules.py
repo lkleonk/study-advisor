@@ -192,6 +192,14 @@ def get_program_rules() -> ProgramRulesCatalogue:
                         ProgramRuleItem(label=name, text=f"{lp} LP, offered {offering}; {note}.", minimum=lp, maximum=lp, unit="LP")
                         for name, lp, offering, note in COMPULSORY_ELECTIVE_MODULES
                     ],
+                    ProgramRuleItem(
+                        label="Wahlpflicht modules with changing topics",
+                        text=(
+                            "The Vorlesungsverzeichnis also lists a 'Wahlpflichtmodul (5 LP)' with a changing topic "
+                            "(for example Atmosphärenchemie). It is not named in the regulations; confirm with the "
+                            "Prüfungsausschuss that it counts."
+                        ),
+                    ),
                 ],
                 sources=[STUDY_REGULATIONS, AMENDMENT_2026],
             ),

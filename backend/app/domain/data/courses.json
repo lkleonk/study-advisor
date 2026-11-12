@@ -2906,5 +2906,245 @@
     "name": "Moderne Aspekte der Chemie C",
     "lp": 5,
     "aliases": []
+  },
+  {
+    "id": "wahlpflichtmodul_chemie",
+    "name": "Wahlpflichtmodul Chemie (changing topic)",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierung_anorganische_chemie",
+    "name": "Spezialisierung Anorganische Chemie (changing topic)",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierung_organische_chemie",
+    "name": "Spezialisierung Organische Chemie (changing topic)",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierung_physikalische_chemie",
+    "name": "Spezialisierung Physikalische Chemie (changing topic)",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "spezialisierung_nachhaltigkeit_in_der_chemie",
+    "name": "Spezialisierung Nachhaltigkeit in der Chemie (changing topic)",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "wahlmodul_chemie",
+    "name": "Wahlmodul (changing topic)",
+    "lp": 5,
+    "aliases": []
+  },
+  {
+    "id": "medizinische_chemie_medicinal_chemistry",
+    "name": "Medizinische Chemie / Medicinal Chemistry",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "laser_synchrotron_and_fel",
+    "name": "Laser, Synchrotron and FEL",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "computational_chemistry_fuer_molekulare_systeme",
+    "name": "Computational Chemistry für molekulare Systeme",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "bioanorganische_chemie",
+    "name": "Bioanorganische Chemie",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "oc_8_organokatalyse",
+    "name": "OC 8: Organokatalyse",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "transport_phenomena_in_functional_materials",
+    "name": "Transport Phenomena in Functional Materials",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "converting_industrial_waste_streams_into_valuable_chemicals_via_sustainable_chemistry",
+    "name": "Converting industrial waste streams into valuable chemicals via sustainable chemistry",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "medicinal_chemistry_with_a_focus_on_plant_derived_drugs",
+    "name": "Medicinal chemistry with a focus on plant-derived drugs",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "physical_chemistry_of_polymers",
+    "name": "Physical Chemistry of Polymers",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "funktionale_polymeroberflaechen_functional_polymer_surfaces",
+    "name": "Funktionale Polymeroberflächen / Functional polymer surfaces",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "nanotechnologie_charakterisierung_von_nanomaterialien_in_biologischen_systemen_aufnahme_bi",
+    "name": "Nanotechnologie: Charakterisierung von Nanomaterialien in biologischen Systemen, Aufnahme/ Biokinetik, Exposition und Toxizitätstestung",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "writing_lab_fuer_chemiker_innen",
+    "name": "Writing Lab für Chemiker*innen",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "fortgeschrittene_lichtmikroskopie_und_zellbasierte_analysen_in_biomedizinischer_forschung",
+    "name": "Fortgeschrittene Lichtmikroskopie und zellbasierte Analysen in biomedizinischer Forschung und Neurowissenschaften",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "polymere_in_medizin_und_pharmazie_vom_molekularen_design_zur_klinischen_anwendung",
+    "name": "Polymere in Medizin und Pharmazie - vom molekularen Design zur klinischen Anwendung",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "quality_assurance_with_physicochemical_methods_qualitaetssicherung_mit_methoden_der_physik",
+    "name": "Quality Assurance with Physicochemical Methods / Qualitätssicherung mit Methoden der physikalischen Chemie",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "einfuehrung_in_die_elektronenmikroskopie",
+    "name": "Einführung in die Elektronenmikroskopie",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "strukturuntersuchungen_an_supramolekularen_architekturen_und_proteinen_mit_elektronenmikro",
+    "name": "Strukturuntersuchungen an supramolekularen Architekturen und Proteinen mit elektronenmikroskopischen Methoden",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "ai_literacy_and_data_science_for_chemical_sciences",
+    "name": "AI Literacy and Data Science for Chemical Sciences",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "atmosphaerenchemie",
+    "name": "Atmosphärenchemie",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "chemistry_of_sustainable_polymers",
+    "name": "Chemistry of Sustainable Polymers",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "botschafter_innen_fuer_das_fach_chemie_aufbauveranstaltung",
+    "name": "Botschafter*innen für das Fach Chemie (Aufbauveranstaltung)",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "einfuehrung_in_die_arzneimittelzulassung_introduction_to_drug_regulatory_affairs",
+    "name": "Einführung in die Arzneimittelzulassung / Introduction to Drug Regulatory Affairs",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "moderne_methoden_der_agrochemie",
+    "name": "Moderne Methoden der Agrochemie",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "botschafter_innen_fuer_das_fach_chemie_basisveranstaltung",
+    "name": "Botschafter*innen für das Fach Chemie (Basisveranstaltung)",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "adaptive_liganden_und_molekulare_elektro_katalyse",
+    "name": "Adaptive Liganden und Molekulare (Elektro-)Katalyse",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "heterocycles_and_bioisosteres_synthesis_and_application_in_drug_discovery",
+    "name": "Heterocycles and Bioisosteres: Synthesis and Application in Drug Discovery",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "nanoporous_materials_for_devices",
+    "name": "Nanoporous Materials for Devices",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "zielgerichtete_wirkstoffe_und_molekulare_diagnostika",
+    "name": "Zielgerichtete Wirkstoffe und molekulare Diagnostika",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "chemie_und_biologie_der_kohlenhydrate",
+    "name": "Chemie und Biologie der Kohlenhydrate",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "management_of_entrepreneurial_projects",
+    "name": "Management of Entrepreneurial Projects",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "polymer_degradation_and_stability",
+    "name": "Polymer Degradation and Stability",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "functional_polymers_in_view_of_industrial_applications",
+    "name": "Functional Polymers in View of Industrial Applications",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "advanced_biomolecular_spectroscopy",
+    "name": "Advanced Biomolecular Spectroscopy",
+    "lp": null,
+    "aliases": []
+  },
+  {
+    "id": "qualitaetssicherung_mit_methoden_der_physikalischen_chemie",
+    "name": "Qualitätssicherung mit Methoden der physikalischen Chemie",
+    "lp": null,
+    "aliases": []
   }
 ]

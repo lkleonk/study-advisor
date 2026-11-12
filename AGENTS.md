@@ -84,10 +84,10 @@ fu_berlin_cs_consultant/
           bsc_informatik/       # each: __init__.py, prompts.py, degree_rules.py, program_rules.py
           bsc_physik/
           bsc_bioinformatik/    # joint FU/Charité programme
-          bsc_chemie/           # no course offerings yet
+          bsc_chemie/
           msc_informatik/       # only degree with plan validation enabled
           msc_physik/
-          msc_chemie/           # no course offerings yet
+          msc_chemie/
           msc_computational_sciences/  # joint programme of four Fachbereiche
           msc_data_science/     # + module_catalog.py (canonical checklist modules)
       services/

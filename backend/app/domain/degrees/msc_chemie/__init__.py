@@ -1,8 +1,8 @@
 """FU Berlin M.Sc. Chemie, 2024 study and examination regulations as amended in 2026.
 
-Provides the rules catalogue (including the 2023 admission regulations) and the
-canonical module list. There are no course offerings yet, and deterministic
-study-plan validation is not available.
+Provides the rules catalogue (including the 2023 admission regulations), the
+canonical module list, and course offerings. Deterministic study-plan
+validation is not available for this degree.
 """
 
 from app.domain.catalog_data import module_names

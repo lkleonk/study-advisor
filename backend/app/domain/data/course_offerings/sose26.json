@@ -2123,6 +2123,1046 @@
       ],
       "url": "https://www.fu-berlin.de/vv/de/lv/1071952?m=408168&pc=1085377&sm=965826",
       "uebung_url": "https://www.fu-berlin.de/vv/de/lv/1071954?m=408168&pc=1085377&sm=965826"
+    },
+    {
+      "course_id": "allgemeine_und_anorganische_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-13",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        },
+        {
+          "date": "2026-04-16",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979370?m=1490069&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979369?m=1490069&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "praktikum_allgemeine_und_anorganische_chemie",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "14:00",
+          "end": "17:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979403?m=1490078&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "chemie_der_metalle",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-13",
+          "start": "09:00",
+          "end": "10:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        },
+        {
+          "date": "2026-04-14",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-20",
+          "start": "08:00",
+          "end": "09:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979405?m=1490085&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979404?m=1490085&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "moderne_anorganische_molekuel_und_festkoerperchemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "09:00",
+          "end": "10:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        },
+        {
+          "date": "2026-04-15",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-21",
+          "start": "08:00",
+          "end": "09:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979475?m=1490103&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979474?m=1490103&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "grundlagen_der_organischen_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Gr. Hörsaal (Raum B.001) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-20",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Gr. Hörsaal (Raum B.001) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979373?m=1490113&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979372?m=1490113&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "reaktionsmechanismen_der_organischen_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-16",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-23",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979375?m=1490122&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979374?m=1490122&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "organisch_chemisches_grundpraktikum",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-07-13",
+          "start": "12:00",
+          "end": "18:00",
+          "room": "Gr. Hörsaal (Raum B.001) (Arnimallee 22)"
+        }
+      ],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979408?m=1490131&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "organische_synthesechemie_und_syntheseplanung",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-13",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-15",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-22",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979383?m=1490141&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979382?m=1490141&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "praktikum_anorganische_und_organische_synthesechemie",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979545?m=1490150&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "chemische_thermodynamik",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-16",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-24",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-24",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979379?m=1490171&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979378?m=1490171&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "physikalisch_chemisches_grundpraktikum",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979487?m=1490180&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "chemische_kinetik",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-16",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-16",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979385?m=1490200&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979384?m=1490200&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "physikalisch_chemisches_fortgeschrittenen_praktikum",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979548?m=1490209&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "grundlagen_der_mathematik_fuer_das_fach_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Gr. Hörsaal (Raum B.001) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-20",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-21",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-22",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-22",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-24",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-24",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-24",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR 34.16/17 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-24",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "SR 34.16/17 (Takustr. 3)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979390?m=1490217&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979389?m=1490217&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "aufbaukurs_mathematik_fuer_das_fach_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-16",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-16",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-21",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979402?m=1490226&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979401?m=1490226&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "physik_fuer_die_faecher_chemie_und_biochemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Gr. Hörsaal (Raum B.001) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-16",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Gr. Hörsaal (Raum B.001) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-21",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "1.1.26 Seminarraum E1 (Arnimallee 14)"
+        },
+        {
+          "date": "2026-04-21",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "1.1.53 Seminarraum E2 (Arnimallee 14)"
+        },
+        {
+          "date": "2026-04-22",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "1.1.16 FB-Raum (Arnimallee 14)"
+        },
+        {
+          "date": "2026-04-23",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "1.3.21 Seminarraum T1 (Arnimallee 14)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/1054102?m=1490235&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/1054101?m=1490235&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "radiochemisches_praktikum",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/985890?m=1544182&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "bioorganische_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-17",
+          "start": "12:00",
+          "end": "14:00"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979410?m=1490257&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979409?m=1490257&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "grundlagen_der_biochemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-21",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR 14.01 (Takustr. 3)"
+        },
+        {
+          "date": "2026-04-22",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR 34.16/17 (Takustr. 3)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979506?m=1490302&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979505?m=1490302&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "naturwissenschaftliche_messdatenerfassung",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-17",
+          "start": "16:00",
+          "end": "18:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979437?m=1489438&pc=914134&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979436?m=1489438&pc=914134&sm=965826"
+    },
+    {
+      "course_id": "professionelle_naturwissenschaftliche_praesentationstechniken",
+      "type": "seminar",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR Anorganik (V005) (Fabeckstr. 34 / 36)"
+        },
+        {
+          "date": "2026-04-16",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR Anorganik (V005) (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979494?m=1489447&pc=914226&sm=965826"
+    },
+    {
+      "course_id": "medizinische_chemie_medicinal_chemistry",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "14:00",
+          "end": "17:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979450?m=1489454&pc=914226&sm=965826"
+    },
+    {
+      "course_id": "laser_synchrotron_and_fel",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979440?m=1489454&pc=914226&sm=965826"
+    },
+    {
+      "course_id": "koordinationschemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-13",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        },
+        {
+          "date": "2026-04-15",
+          "start": "14:00",
+          "end": "15:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-15",
+          "start": "15:00",
+          "end": "16:00",
+          "room": "Hs Anorganik (Fabeckstr. 34 / 36)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979491?m=1491480&pc=914358&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979490?m=1491480&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "stereoselektive_synthese",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-16",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-16",
+          "start": "14:00",
+          "end": "15:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979465?m=1491533&pc=914358&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979464?m=1491533&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "statistische_thermodynamik",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-13",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-17",
+          "start": "08:00",
+          "end": "10:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979433?m=1491570&pc=914358&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979432?m=1491570&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "moderne_methoden_der_spektroskopie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-20",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-22",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/979486?m=1491579&pc=914358&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/979485?m=1491579&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "wissenschaftliche_vortraege_und_praesentationen_im_fach_chemie",
+      "type": "seminar",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-05-27",
+          "start": "16:00",
+          "end": "17:00",
+          "room": "Hs A (Raum B.006, 200 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979510?m=1491589&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "lehren_im_fach_chemie",
+      "type": "seminar",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-16",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "SR Chemie-24 (Raum B.-131, UG1) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-05-28",
+          "start": "14:00",
+          "end": "15:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "url": "https://www.fu-berlin.de/vv/de/lv/979511?m=1491596&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "moderne_aspekte_der_nichtmetallchemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979471?m=1491815&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "computational_chemistry_fuer_molekulare_systeme",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR Chemie-24 (Raum B.-131, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/1045976?m=1491824&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "bioanorganische_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-16",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979476?m=1491833&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "advanced_biochemistry_a",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "15:00",
+          "end": "16:30",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979360?m=1491888&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "advanced_biochemistry_b",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "15:00",
+          "end": "16:30",
+          "room": "Lise-Meitner-Hörsaal (Thielallee 63)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979919?m=1491897&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "totalsynthesen_und_syntheseplanung",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR Chemie-24 (Raum B.-131, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979551?m=1492016&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "supramolekulare_chemie",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "SR Chemie-24 (Raum B.-131, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979906?m=1492025&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "oc_8_organokatalyse",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs Kristallographie (Takustr. 6)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/1041294?m=1492050&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "transport_phenomena_in_functional_materials",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-15",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/982255?m=1492153&pc=914358&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/982254?m=1492153&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "chemische_prozesse_an_oberflaechen_und_grenzflaechen",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-14",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/980188?m=1492099&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "physics_and_chemistry_of_sustainability_b",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/981947?m=1492290&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "converting_industrial_waste_streams_into_valuable_chemicals_via_sustainable_chemistry",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/980194?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "medicinal_chemistry_with_a_focus_on_plant_derived_drugs",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-05-18",
+          "start": "16:00",
+          "end": "18:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/1086378?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "physical_chemistry_of_polymers",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-16",
+          "start": "16:30",
+          "end": "18:45",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        },
+        {
+          "date": "2026-04-21",
+          "start": "16:30",
+          "end": "18:45",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979489?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "funktionale_polymeroberflaechen_functional_polymer_surfaces",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979479?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "nanotechnologie_charakterisierung_von_nanomaterialien_in_biologischen_systemen_aufnahme_bi",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-13",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR Chemie-24 (Raum B.-131, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979531?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "writing_lab_fuer_chemiker_innen",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-15",
+          "start": "10:00",
+          "end": "12:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        }
+      ],
+      "uebungen": [
+        {
+          "date": "2026-04-15",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "SR 23.02 (Takustr. 3)"
+        }
+      ],
+      "uebung_url": "https://www.fu-berlin.de/vv/de/lv/980360?m=1492346&pc=914358&sm=965826",
+      "url": "https://www.fu-berlin.de/vv/de/lv/980359?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "fortgeschrittene_lichtmikroskopie_und_zellbasierte_analysen_in_biomedizinischer_forschung",
+      "type": "seminar",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/980365?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "polymere_in_medizin_und_pharmazie_vom_molekularen_design_zur_klinischen_anwendung",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-05-22",
+          "start": "08:30",
+          "end": "12:00",
+          "room": "SR Chemie-64 (Raum B.-132, UG1) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/980298?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "quality_assurance_with_physicochemical_methods_qualitaetssicherung_mit_methoden_der_physik",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-17",
+          "start": "12:00",
+          "end": "14:00",
+          "room": "SR PTC (Raum A.006, EG) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/979461?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "einfuehrung_in_die_elektronenmikroskopie",
+      "type": "seminar",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/1053249?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "strukturuntersuchungen_an_supramolekularen_architekturen_und_proteinen_mit_elektronenmikro",
+      "type": "praktikum",
+      "lp": null,
+      "first_sessions": [],
+      "url": "https://www.fu-berlin.de/vv/de/lv/1086404?m=1492346&pc=914358&sm=965826"
+    },
+    {
+      "course_id": "ai_literacy_and_data_science_for_chemical_sciences",
+      "type": "vl",
+      "lp": null,
+      "first_sessions": [
+        {
+          "date": "2026-04-22",
+          "start": "14:00",
+          "end": "16:00",
+          "room": "Hs B (Raum B.004, 100 Pl.) (Arnimallee 22)"
+        }
+      ],
+      "uebungen": [],
+      "uebung_url": null,
+      "url": "https://www.fu-berlin.de/vv/de/lv/1034389?m=1492409&pc=914358&sm=965826"
     }
   ]
 }

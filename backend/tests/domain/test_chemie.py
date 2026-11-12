@@ -1,5 +1,10 @@
 from app.domain.catalog_data import load_degree_module_data, module_names
-from app.domain.course_offerings import available_semesters, validate_course_catalog
+from app.domain.course_offerings import (
+    available_semesters,
+    get_course_bucket,
+    project_offerings,
+    validate_course_catalog,
+)
 from app.domain.degrees import get_degree
 from app.services.nodes.scope_classifier import heuristic_classify
 
@@ -47,15 +52,30 @@ def test_msc_inorganic_specialisation_follows_the_2026_amendment():
     assert "radiochemisches_praktikum" in module_names(MSC)
 
 
-def test_chemie_module_lists_are_valid_without_offerings():
+def test_chemie_offerings_are_valid_and_carry_module_lp():
     validate_course_catalog()
 
     for degree_id in (BSC, MSC):
         degree = get_degree(degree_id)
         areas = {module["area"] for module in load_degree_module_data(degree_id)["modules"]}
         assert areas == set(degree.course_areas)
-        assert available_semesters(degree_id) == []
+        assert available_semesters(degree_id) == ["sose26", "wise26-27"]
         assert degree.plan_validation_enabled is False
+        tree = project_offerings(degree_id)
+        assert {area for semester in tree.values() for area in semester} <= set(degree.course_areas)
+        assert all(course["lp"] for semester in tree.values() for area in semester.values() for courses in area.values() for course in courses)
+
+    bsc_lectures = get_course_bucket(BSC, "wise26-27/physikalische_chemie/vl")["courses"]
+    atombau = next(course for course in bsc_lectures if course["title"] == "Atombau und chemische Bindung")
+    assert atombau["lp"] == 8
+
+
+def test_changing_topic_modules_explain_how_they_count():
+    wahlbereich = get_course_bucket(MSC, "sose26/wahlbereich/vl")["courses"]
+    medicinal = next(course for course in wahlbereich if course["title"].startswith("Medizinische Chemie"))
+
+    assert medicinal["module_catalog_name"] == "Moderne Aspekte der Chemie A"
+    assert "Moderne Aspekte der Chemie A, B and C" in medicinal["credit_note"]
 
 
 def test_heuristic_fallback_uses_chemie_terms():

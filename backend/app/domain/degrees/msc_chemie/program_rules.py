@@ -213,6 +213,14 @@ def get_program_rules() -> ProgramRulesCatalogue:
                     ProgramRuleItem(label="Specialisation volume", text="5 to 20 LP in total.", minimum=5, maximum=20, unit="LP"),
                     *[ProgramRuleItem(label=area, text=f"{modules}.") for area, modules in SPECIALISATION_AREAS],
                     ProgramRuleItem(
+                        label="Modules with changing topics",
+                        text=(
+                            "The Vorlesungsverzeichnis also lists open 'Spezialisierung' modules per topic area "
+                            "(Anorganische, Organische, Physikalische Chemie, Nachhaltigkeit) whose lecture changes each "
+                            "semester, for example Bioanorganische Chemie or Nanoporous Materials for Devices."
+                        ),
+                    ),
+                    ProgramRuleItem(
                         label="2026 change",
                         text=(
                             "The 2026 amendment replaced the inorganic list with the four modules above, adding "
@@ -236,6 +244,14 @@ def get_program_rules() -> ProgramRulesCatalogue:
                         text=(
                             "At least one chemistry module from the Wahlpflicht, project, or specialisation area, or one "
                             "of Moderne Aspekte der Chemie A, B, or C (5 LP each, every semester, no module examination)."
+                        ),
+                    ),
+                    ProgramRuleItem(
+                        label="Moderne Aspekte and Wahlmodule",
+                        text=(
+                            "Each semester the Vorlesungsverzeichnis lists many single lectures (for example medicinal "
+                            "chemistry, polymers, or electron microscopy) for Moderne Aspekte der Chemie A, B, and C, and "
+                            "further courses as 'Wahlmodul'. One such course makes up one 5-LP module."
                         ),
                     ),
                     ProgramRuleItem(

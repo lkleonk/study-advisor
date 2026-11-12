@@ -18,9 +18,19 @@ FU-Mitteilungen 12/2024), `msc_physik` (M.Sc. Physik, FU-Mitteilungen
 34/2023), `msc_computational_sciences` (M.Sc. Computational Sciences,
 FU-Mitteilungen 21/2025, amended 27/2026), and `bsc_chemie` / `msc_chemie`
 (B.Sc. and M.Sc. Chemie, both FU-Mitteilungen 17/2024, amended 13/2026). Both
-Chemie degrees have a rules catalogue and module list but no course offerings
-and no plan validation; their `offering_credits` are empty, so the Course
-Registry shows no semesters. The 2026 amendment replaced "Grundlagen der
+Chemie degrees have a rules catalogue, a module list with FU module codes, and
+SoSe 2026 / WiSe 2026/27 offerings, without plan validation. Offerings come from
+the VV trees Kernfach Chemie 2024 (`modul?id=914134`), ABV Chemie 2024
+(`914226`, only its `0160c` modules, not the general ABV catalogue) and the
+M.Sc. 2024 tree (`914358`); the 2013 trees are ignored. A named module becomes
+one offering (its lecture, or its Praktikum for lab modules, with the Übung
+groups). The VV's changing-topic slots (B.Sc. "Wahlpflichtmodul", M.Sc.
+"Spezialisierung <topic area>", "Wahlmodul", Berufsorientierung) are modelled
+as generic modules (`wahlpflichtmodul_chemie`, `spezialisierung_*`,
+`wahlmodul_chemie`), and each lecture listed there is its own offering with a
+`credit_note`. Lectures listed for Moderne Aspekte der Chemie A, B, and C are
+placed once, on `moderne_aspekte_der_chemie_a`, with a note naming the letters.
+Lectures already curated for Computational Sciences keep their course id. The 2026 amendment replaced "Grundlagen der
 Radiochemie" with "Radiochemie: Grundlagen und moderne Anwendungen" plus
 "Radiochemisches Praktikum"; the module lists follow the amended text. The
 M.Sc. areas are the three Wahlpflicht topic areas plus `wahlpflicht_uebergreifend`,
