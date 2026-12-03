@@ -1,5 +1,6 @@
 "use client";
 
+import CheckIcon from "@mui/icons-material/Check";
 import Alert from "@mui/material/Alert";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -11,11 +12,12 @@ import DialogActions from "@mui/material/DialogActions";
 import DialogContent from "@mui/material/DialogContent";
 import DialogTitle from "@mui/material/DialogTitle";
 import FormControlLabel from "@mui/material/FormControlLabel";
+import FormHelperText from "@mui/material/FormHelperText";
 import Link from "@mui/material/Link";
 import Stack from "@mui/material/Stack";
 import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 import { sendFeedback } from "@/services/api";
 import type { FeedbackRating, FeedbackReason } from "@/types/api";
@@ -60,14 +62,23 @@ export function FeedbackDialog({
   const [comment, setComment] = useState("");
   const [includeChat, setIncludeChat] = useState(true);
   const [showConversation, setShowConversation] = useState(false);
+  const [showErrors, setShowErrors] = useState(false);
+  const commentRef = useRef<HTMLTextAreaElement | null>(null);
+  const firstReasonRef = useRef<HTMLDivElement | null>(null);
   const [isSending, setIsSending] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const conversation = buildFeedbackConversation(messages, message.id);
   const commentRequired = reason === "other";
-  const canSubmit = reason !== null && (!commentRequired || comment.trim().length > 0) && !isSending;
+  const reasonMissing = reason === null;
+  const commentMissing = commentRequired && comment.trim().length === 0;
 
   const handleSubmit = async () => {
-    if (!canSubmit || reason === null) {
+    if (isSending) {
+      return;
+    }
+    if (reason === null || commentMissing) {
+      setShowErrors(true);
+      (reason === null ? firstReasonRef : commentRef).current?.focus();
       return;
     }
     setIsSending(true);
@@ -100,21 +111,42 @@ export function FeedbackDialog({
         {rating === "up" ? "What was good about this answer?" : "What was wrong with this answer?"}
       </DialogTitle>
       <DialogContent>
-        <Stack direction="row" sx={{ flexWrap: "wrap", gap: 1, mb: 2 }} role="group" aria-label="Reason">
-          {REASONS[rating].map((option) => (
+        <Typography id="feedback-reason-label" variant="body2" sx={{ fontWeight: 600, mb: 1 }}>
+          Choose a reason (required)
+        </Typography>
+        <Stack
+          direction="row"
+          sx={{ flexWrap: "wrap", gap: 1 }}
+          role="group"
+          aria-labelledby="feedback-reason-label"
+          aria-describedby={showErrors && reasonMissing ? "feedback-reason-error" : undefined}
+        >
+          {REASONS[rating].map((option, index) => (
             <Chip
               key={option.value}
+              ref={index === 0 ? firstReasonRef : undefined}
+              icon={reason === option.value ? <CheckIcon /> : undefined}
               label={option.label}
               clickable
               disabled={isSending}
               color={reason === option.value ? "primary" : "default"}
               variant={reason === option.value ? "filled" : "outlined"}
               aria-pressed={reason === option.value}
-              onClick={() => setReason(option.value)}
+              onClick={() => {
+                setReason(option.value);
+                setShowErrors(false);
+              }}
             />
           ))}
         </Stack>
+        <FormHelperText id="feedback-reason-error" error role="alert">
+          {showErrors && reasonMissing ? "Please choose a reason" : ""}
+        </FormHelperText>
         <TextField
+          sx={{ mt: 2 }}
+          inputRef={commentRef}
+          error={showErrors && commentMissing}
+          helperText={showErrors && commentMissing ? "Please add details" : undefined}
           fullWidth
           multiline
           minRows={2}
@@ -183,7 +215,7 @@ export function FeedbackDialog({
         <Button onClick={onClose} disabled={isSending}>
           Cancel
         </Button>
-        <Button variant="contained" disabled={!canSubmit} onClick={() => void handleSubmit()}>
+        <Button variant="contained" disabled={isSending} onClick={() => void handleSubmit()}>
           {isSending ? "Sending…" : "Send feedback"}
         </Button>
       </DialogActions>

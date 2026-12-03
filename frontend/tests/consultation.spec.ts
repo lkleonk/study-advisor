@@ -105,9 +105,13 @@ test("a student can choose a degree and receive a chat reply", async ({ page }) 
   // Feedback needs a reason and carries the conversation up to the rated answer.
   await page.getByRole("button", { name: "Bad answer" }).last().click();
   const send = page.getByRole("button", { name: "Send feedback" });
-  await expect(send).toBeDisabled();
+  await send.click();
+  await expect(page.getByText("Please choose a reason")).toBeVisible();
   await page.getByRole("button", { name: "Other" }).click();
-  await expect(send).toBeDisabled();
+  await expect(page.getByText("Please choose a reason")).toHaveCount(0);
+  await send.click();
+  await expect(page.getByText("Please add details")).toBeVisible();
+  expect(sentFeedback).toBeUndefined();
   await page.getByRole("button", { name: "Incomplete" }).click();
   await send.click();
   await expect(page.getByText("Thanks for your feedback")).toBeVisible();

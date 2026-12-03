@@ -195,7 +195,8 @@ read-only Course Registry and Degree Rules tabs stay usable throughout.
 ## Answer Feedback
 
 Every assistant bubble has thumbs up/down buttons. Either opens `FeedbackDialog`,
-where a reason chip is required ("Other" also requires details). "Include chat" is on by
+where a reason chip is required ("Other" also requires details).
+Send stays clickable; a missing field is named inline and focused. "Include chat" is on by
 default; turned off, an empty conversation is sent. The dialog states what is
 stored and previews the exact conversation sent
 (`buildFeedbackConversation`: rated answer plus earlier turns, 4 turns at most,
