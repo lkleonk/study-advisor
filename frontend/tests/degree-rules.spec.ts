@@ -119,8 +119,8 @@ async function openRules(page: Page) {
             plan_validation_enabled: true,
           },
           {
-            id: "bsc_physik",
-            display_name: "B.Sc. Physik",
+            id: "bsc_chemie",
+            display_name: "B.Sc. Chemie",
             regulation: "SPO 2024",
             plan_validation_enabled: false,
           },
@@ -129,14 +129,14 @@ async function openRules(page: Page) {
     } else if (url.pathname === "/api/program-rules") {
       await route.fulfill({
         json:
-          url.searchParams.get("degree") === "bsc_physik"
+          url.searchParams.get("degree") === "bsc_chemie"
             ? {
                 ...catalogue,
-                degree_program: "FU Berlin B.Sc. Physik",
+                degree_program: "FU Berlin B.Sc. Chemie",
                 sections: [
                   section("overall-structure", "Overall Structure", [
                     item("Total degree volume", "180 LP total.", 180),
-                    item("Kernfach Physik", "150 LP subject area.", 150),
+                    item("Kernfach Chemie", "150 LP subject area.", 150),
                     item("ABV", "30 LP ABV.", 30),
                   ]),
                 ],
@@ -289,13 +289,13 @@ test("degree changes clear old searches and show the new degree's credits", asyn
   await page
     .getByRole("combobox", { name: "Degree program", exact: true })
     .click();
-  await page.getByRole("option", { name: "B.Sc. Physik", exact: true }).click();
+  await page.getByRole("option", { name: "B.Sc. Chemie", exact: true }).click();
   await expect(
     page.getByRole("textbox", { name: "Search all rules" }),
   ).toHaveValue("");
   const overview = page.getByRole("region", { name: "Degree at a glance" });
   await expect(overview).toContainText("150 LP");
-  await expect(overview).toContainText("Kernfach Physik");
+  await expect(overview).toContainText("Kernfach Chemie");
   await expect(overview).not.toContainText("Informatik");
   await expect(
     page.getByText("Credits already counted in a Bachelor cannot count again."),

@@ -31,12 +31,6 @@ const FALLBACK_DEGREES: DegreeInfo[] = [
     plan_validation_enabled: false,
   },
   {
-    id: "bsc_physik",
-    display_name: "B.Sc. Physik",
-    regulation: "2024 Studien- und Pruefungsordnung (FU-Mitteilungen 12/2024)",
-    plan_validation_enabled: false,
-  },
-  {
     id: "bsc_chemie",
     display_name: "B.Sc. Chemie",
     regulation: "2024 Studien- und Pruefungsordnung (FU-Mitteilungen 17/2024), amended 2026 (13/2026)",
@@ -59,12 +53,6 @@ const FALLBACK_DEGREES: DegreeInfo[] = [
     display_name: "M.Sc. Computational Sciences",
     short_name: "M.Sc. Comp. Sciences",
     regulation: "2025 Studien- und Pruefungsordnung (FU-Mitteilungen 21/2025), amended 2026 (27/2026)",
-    plan_validation_enabled: false,
-  },
-  {
-    id: "msc_physik",
-    display_name: "M.Sc. Physik",
-    regulation: "2024 Studien- und Pruefungsordnung (FU-Mitteilungen 12/2024)",
     plan_validation_enabled: false,
   },
   {

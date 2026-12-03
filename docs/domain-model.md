@@ -12,9 +12,7 @@ instances (`definition.py`). Every session is bound to exactly one degree; the
 LLM never chooses or infers it. Currently registered: `msc_informatik`
 (M.Sc. Informatik, SPO 2014), `msc_data_science` (M.Sc. Data Science,
 FU-Mitteilungen 18/2021), `bsc_informatik` (B.Sc. Informatik,
-FU-Mitteilungen 23/2023), `bsc_physik` (B.Sc. Physik Monobachelor,
-FU-Mitteilungen 12/2024), `msc_physik` (M.Sc. Physik, FU-Mitteilungen
-12/2024), `bsc_bioinformatik` (B.Sc. Bioinformatik, FU-Mitteilungen
+FU-Mitteilungen 23/2023), `bsc_bioinformatik` (B.Sc. Bioinformatik, FU-Mitteilungen
 34/2023), `msc_computational_sciences` (M.Sc. Computational Sciences,
 FU-Mitteilungen 21/2025, amended 27/2026), and `bsc_chemie` / `msc_chemie`
 (B.Sc. and M.Sc. Chemie, both FU-Mitteilungen 17/2024, amended 13/2026). Both
@@ -37,8 +35,7 @@ M.Sc. areas are the three Wahlpflicht topic areas plus `wahlpflicht_uebergreifen
 `projekt`, `spezialisierung`, and `wahlbereich`; specialisation modules listed
 under two topic areas (for example Naturwissenschaftliche Messdatenerfassung)
 are one module. Chemistry courses already curated for Computational Sciences
-(Quantenchemie, Molekülspektroskopie, ...) are reused. Both Physik degrees have a rules catalogue, module list, and SoSe 2026 /
-WiSe 2026/27 offerings, without plan validation. B.Sc. Bioinformatik is a joint
+(Quantenchemie, Molekülspektroskopie, ...) are reused. B.Sc. Bioinformatik is a joint
 FU/Charité programme; its areas follow the regulation's three study areas
 (`informatik`, `mathematik_statistik`, `biologie_chemie`) plus `wahlbereich` and
 `abv`. It reuses the shared B.Sc. Informatik courses (for example Konzepte der
@@ -103,7 +100,7 @@ the common interface, not a generic rule engine:
   modules, never declared by the LLM.
 
 **Adding a degree:** create the package (a `prompts.py` `SPEC`, `program_rules.py`,
-`degree_rules.py`, `__init__.py`; `bsc_physik` is the smallest template), add
+`degree_rules.py`, `__init__.py`; `bsc_informatik` is the smallest template), add
 `degree_modules/<degree>.json` and offerings, register it in `_DEGREES` (its order
 is the picker order: bachelor before master), add its
 area labels to `AREA_LABELS` in `course_offerings.py`, add it to

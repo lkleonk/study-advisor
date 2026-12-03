@@ -31,8 +31,8 @@ deactivated soon; do not reference it in new code or docs.
 A FU Berlin study consultant for multiple degree programs, with a backend-first
 architecture and a standalone Next.js frontend. Supported degrees live in a
 registry (`backend/app/domain/degrees/`): currently `bsc_informatik`,
-`bsc_physik`, `bsc_bioinformatik`, `bsc_chemie`, `msc_informatik`, `msc_data_science`,
-`msc_physik`, `msc_computational_sciences`, and `msc_chemie`. It answers questions using exact local
+`bsc_bioinformatik`, `bsc_chemie`, `msc_informatik`, `msc_data_science`,
+`msc_computational_sciences`, and `msc_chemie`. It answers questions using exact local
 course-offering lookup plus rules in prompts. Study-plan validation with
 deterministic Python rules is switched on per degree via
 `DegreeDefinition.plan_validation_enabled`; currently only `msc_informatik` has it
@@ -43,7 +43,7 @@ chooses or infers the degree. The Course Registry is a second, read-only
 consumer of the degree-scoped course-offering projection; it never reads source
 JSON in the frontend or calls the LLM. See `docs/domain-model.md` for the degree
 registry and data layers. To add a degree, follow the checklist under
-"Adding a degree" in `docs/domain-model.md` (`bsc_physik` is the smallest template).
+"Adding a degree" in `docs/domain-model.md` (`bsc_informatik` is the smallest template).
 
 ## Important Paths
 
@@ -82,11 +82,9 @@ fu_berlin_cs_consultant/
           definition.py         # DegreeDefinition + DegreePrompts contract
           prompt_builder.py     # shared prompt templates; build_prompts(spec)
           bsc_informatik/       # each: __init__.py, prompts.py, degree_rules.py, program_rules.py
-          bsc_physik/
           bsc_bioinformatik/    # joint FU/Charité programme
           bsc_chemie/
           msc_informatik/       # only degree with plan validation enabled
-          msc_physik/
           msc_chemie/
           msc_computational_sciences/  # joint programme of four Fachbereiche
           msc_data_science/     # + module_catalog.py (canonical checklist modules)

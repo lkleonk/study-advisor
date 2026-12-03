@@ -83,23 +83,12 @@ AREA_LABELS = {
         "free_elective": "Free elective",
         "abv": "ABV",
     },
-    "bsc_physik": {
-        "compulsory": "Compulsory Physik",
-        "compulsory_elective": "Compulsory-elective Physik",
-        "abv": "ABV",
-    },
     "bsc_bioinformatik": {
         "informatik": "Informatik/Algorithmische Bioinformatik",
         "mathematik_statistik": "Mathematik/Statistik",
         "biologie_chemie": "Biologie/Chemie/Biochemie",
         "wahlbereich": "Wahlbereich",
         "abv": "ABV",
-    },
-    "msc_physik": {
-        "compulsory": "Compulsory modules",
-        "compulsory_elective": "Compulsory-elective (Wahlpflicht)",
-        "elective": "Elective area (Wahlbereich)",
-        "research_phase": "Research phase",
     },
     "msc_computational_sciences": {
         "synchronisation": "Synchronisierungsbereich",
