@@ -4,6 +4,7 @@ test("a student can choose a degree and receive a chat reply", async ({ page }) 
   // Record what the frontend sends so we can check it at the end.
   let selectedDegree: string | undefined;
   let sentMessage: string | undefined;
+  let sentFeedback: Record<string, unknown> | undefined;
 
   // Prevent the optional WizardFlow popup from covering the chat during this test.
   await page.addInitScript(() => {
@@ -63,6 +64,12 @@ test("a student can choose a degree and receive a chat reply", async ({ page }) 
       return;
     }
 
+    if (path === "/api/feedback" && request.method() === "POST") {
+      sentFeedback = request.postDataJSON();
+      await route.fulfill({ status: 204 });
+      return;
+    }
+
     // Make any unhandled API request visible as a failure in the app.
     await route.fulfill({ status: 404, json: { detail: `Unexpected API request: ${path}` } });
   });
@@ -94,4 +101,25 @@ test("a student can choose a degree and receive a chat reply", async ({ page }) 
   ]);
   await expect(page.getByRole("link", { name: "degree rules", exact: true }))
     .toHaveAttribute("href", "https://www.fu-berlin.de/");
+
+  // Feedback needs a reason and carries the conversation up to the rated answer.
+  await page.getByRole("button", { name: "Bad answer" }).last().click();
+  const send = page.getByRole("button", { name: "Send feedback" });
+  await expect(send).toBeDisabled();
+  await page.getByRole("button", { name: "Other" }).click();
+  await expect(send).toBeDisabled();
+  await page.getByRole("button", { name: "Incomplete" }).click();
+  await send.click();
+  await expect(page.getByText("Thanks for your feedback")).toBeVisible();
+  expect(sentFeedback).toMatchObject({ rating: "down", reason: "incomplete" });
+  expect(sentFeedback?.conversation).toHaveLength(4);
+
+  // Turning off "Include chat" sends the feedback without any conversation.
+  await page.getByRole("button", { name: "Good answer" }).first().click();
+  await page.getByRole("button", { name: "Helpful" }).click();
+  await page.getByRole("checkbox", { name: /Include chat/ }).uncheck();
+  await expect(page.getByRole("button", { name: "Show what is sent" })).toHaveCount(0);
+  await send.click();
+  await expect(page.getByText("Thanks for your feedback")).toHaveCount(2);
+  expect(sentFeedback).toMatchObject({ rating: "up", reason: "helpful", conversation: [] });
 });

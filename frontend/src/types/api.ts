@@ -212,3 +212,25 @@ export type CourseOfferingsCatalogue = {
   source_note: string;
   semesters: CourseOfferingSemester[];
 };
+
+export type FeedbackRating = "up" | "down";
+
+export type FeedbackReason =
+  | "accurate"
+  | "clear"
+  | "helpful"
+  | "incorrect"
+  | "outdated"
+  | "incomplete"
+  | "unclear"
+  | "other";
+
+export type FeedbackRequest = {
+  rating: FeedbackRating;
+  reason: FeedbackReason;
+  comment: string;
+  degree: string;
+  message_type: MessageType | null;
+  /** Oldest first; the last entry is the rated answer. Empty if the user excluded the chat. */
+  conversation: { role: "user" | "assistant"; content: string }[];
+};

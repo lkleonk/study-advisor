@@ -144,3 +144,9 @@ daily_quota = InMemoryDailyQuota(
     global_action_limit=settings.QUOTA.DAILY_GLOBAL_ACTIONS,
     user_action_limit=settings.QUOTA.DAILY_USER_ACTIONS,
 )
+
+# Separate counters: feedback is abuse-limited but never spends chat allowance.
+feedback_quota = InMemoryDailyQuota(
+    global_action_limit=settings.FEEDBACK.DAILY_GLOBAL_LIMIT,
+    user_action_limit=settings.FEEDBACK.DAILY_USER_LIMIT,
+)

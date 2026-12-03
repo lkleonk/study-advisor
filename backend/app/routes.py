@@ -13,6 +13,7 @@ from app.domain.program_rules import ProgramRulesCatalogue
 from app.models import (
     CourseOfferingsCatalogue,
     DegreeInfo,
+    FeedbackRequest,
     HealthResponse,
     MessageRequest,
     ModelReply,
@@ -22,9 +23,9 @@ from app.models import (
     TranscriptUploadResponse,
     UsageResponse,
 )
-from app.services import wizardflow_service
+from app.services import feedback_service, wizardflow_service
 from app.services.model_service import ModelService
-from app.services.quota_service import daily_quota
+from app.services.quota_service import DailyQuotaExceeded, daily_quota, feedback_quota
 from app.settings import settings
 
 
@@ -34,6 +35,7 @@ course_offerings_router = APIRouter(prefix="/api/course-offerings", tags=["Cours
 degrees_router = APIRouter(prefix="/api/degrees", tags=["Degrees"])
 health_router = APIRouter(tags=["Health"])
 usage_router = APIRouter(prefix="/api/usage", tags=["Usage"])
+feedback_router = APIRouter(prefix="/api/feedback", tags=["Feedback"])
 tracing_router = APIRouter(prefix="/api/tracing", tags=["Tracing"])
 
 model_service = ModelService()
@@ -115,6 +117,24 @@ async def read_usage(request: Request):
         "diagnostic_tracing_enabled": settings.WIZARDFLOW.ENABLED,
         "quota_scope": "client_ip",
     }
+
+
+@feedback_router.post("", status_code=status.HTTP_204_NO_CONTENT)
+async def submit_feedback(feedback: FeedbackRequest, request: Request):
+    _ensure_known_degree(feedback.degree)
+    try:
+        feedback_quota.consume_user_action(_client_id(request))
+    except DailyQuotaExceeded as exc:
+        # Own error code and no X-RateLimit headers: this is not the chat allowance.
+        raise HTTPException(
+            status_code=429,
+            detail={
+                "error_code": "feedback_limit_reached",
+                "message": "The daily feedback limit has been reached. Please try again tomorrow.",
+            },
+        ) from exc
+    feedback_service.log_feedback(feedback)
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @tracing_router.post("/reinit", response_model=TracingReinitResponse)

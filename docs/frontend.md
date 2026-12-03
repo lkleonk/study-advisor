@@ -192,6 +192,16 @@ are disabled while exhausted, the placeholder shows the reset time, and a line
 under the input ("Continue in your own AI assistant") reopens the dialog. The
 read-only Course Registry and Degree Rules tabs stay usable throughout.
 
+## Answer Feedback
+
+Every assistant bubble has thumbs up/down buttons. Either opens `FeedbackDialog`,
+where a reason chip is required ("Other" also requires details). "Include chat" is on by
+default; turned off, an empty conversation is sent. The dialog states what is
+stored and previews the exact conversation sent
+(`buildFeedbackConversation`: rated answer plus earlier turns, 4 turns at most,
+uploaded file names removed). After sending, the vote is final and kept on the
+message in `sessionStorage`.
+
 ## Chat Export And Reset
 
 `Download chat` creates a Markdown file entirely in the browser. It includes

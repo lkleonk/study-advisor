@@ -244,6 +244,11 @@ Phase 4 — frontend:
 [x] Header degree switcher with `DegreeSwitchDialog` (data-loss warning, chat download, Study Plan print shortcut).
 [x] Session creation sends the degree; Degree Rules tab refetches per degree.
 
+Answer feedback:
+
+[x] Thumbs up/down with a required reason, `POST /api/feedback`, and JSON log lines in Log Analytics (30 days).
+[ ] Release the backend before the frontend.
+
 Phase 5 — docs:
 
 [x] Update `AGENTS.md`, `README.md`, `docs/agent-flow.md`, `docs/agent-flow.html`, `docs/frontend.md`, `implementation.md`.

@@ -1,7 +1,7 @@
 from datetime import datetime
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 from app.domain.degrees import DEFAULT_DEGREE_ID
 from app.domain.study_plan import StudyPlan
@@ -97,6 +97,48 @@ class UsageResponse(BaseModel):
     session_inactivity_ttl_seconds: int
     diagnostic_tracing_enabled: bool
     quota_scope: Literal["client_ip"] = "client_ip"
+
+
+# Rated turn plus the turns before it; matches the answer composer's default history.
+FEEDBACK_MAX_TURNS = 4
+
+
+class FeedbackMessage(BaseModel):
+    role: Literal["user", "assistant"]
+    content: str = Field(min_length=1, max_length=6000)
+
+
+class FeedbackRequest(BaseModel):
+    rating: Literal["up", "down"]
+    reason: Literal[
+        "accurate",
+        "clear",
+        "helpful",
+        "incorrect",
+        "outdated",
+        "incomplete",
+        "unclear",
+        "other",
+    ]
+    comment: str = Field(default="", max_length=1000)
+    degree: str
+    message_type: (
+        Literal["degree_question", "course_offering_question", "plan_check", "off_topic"] | None
+    ) = None
+    # Last entry is the rated answer; empty when the user excluded the chat.
+    conversation: list[FeedbackMessage] = Field(max_length=FEEDBACK_MAX_TURNS * 2)
+
+    @model_validator(mode="after")
+    def check_consistency(self) -> "FeedbackRequest":
+        self.comment = self.comment.strip()
+        positive = {"accurate", "clear", "helpful"}
+        if self.reason != "other" and (self.reason in positive) != (self.rating == "up"):
+            raise ValueError("reason does not match rating")
+        if self.reason == "other" and not self.comment:
+            raise ValueError("comment is required for reason 'other'")
+        if self.conversation and self.conversation[-1].role != "assistant":
+            raise ValueError("conversation must end with the rated answer")
+        return self
 
 
 class Citation(BaseModel):

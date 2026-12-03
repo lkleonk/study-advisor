@@ -5,6 +5,10 @@ import DataUsageOutlinedIcon from "@mui/icons-material/DataUsageOutlined";
 import DownloadOutlinedIcon from "@mui/icons-material/DownloadOutlined";
 import InfoOutlinedIcon from "@mui/icons-material/InfoOutlined";
 import SendOutlinedIcon from "@mui/icons-material/SendOutlined";
+import ThumbDownIcon from "@mui/icons-material/ThumbDown";
+import ThumbDownOutlinedIcon from "@mui/icons-material/ThumbDownOutlined";
+import ThumbUpIcon from "@mui/icons-material/ThumbUp";
+import ThumbUpOutlinedIcon from "@mui/icons-material/ThumbUpOutlined";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import Chip from "@mui/material/Chip";
@@ -22,7 +26,12 @@ import { useDegree } from "@/context/DegreeContext";
 import { useSettings } from "@/context/SettingsContext";
 import { useUsage } from "@/context/UsageContext";
 import { createSession, quotaErrorCode, sendMessage } from "@/services/api";
-import type { RuleCheckResult, StudyPlan, TranscriptUploadResponse } from "@/types/api";
+import type {
+  FeedbackRating,
+  RuleCheckResult,
+  StudyPlan,
+  TranscriptUploadResponse,
+} from "@/types/api";
 
 import {
   buildTranscriptChatMessages,
@@ -32,6 +41,7 @@ import {
 } from "./chatMessages";
 import { CitationList } from "./CitationList";
 import { ChatErrorDialog, DEFAULT_CHAT_ERROR_MESSAGE } from "./ChatErrorDialog";
+import { FeedbackDialog } from "./FeedbackDialog";
 import { LinkifiedText } from "./LinkifiedText";
 import { issueChipSx, RuleCheckPanel } from "./RuleCheckPanel";
 import { TranscriptUpload } from "./TranscriptUpload";
@@ -86,6 +96,10 @@ export function ChatTab({
   const [error, setError] = useState<string | null>(null);
   const [errorDialogOpen, setErrorDialogOpen] = useState(false);
   const [expandedRuleMessageId, setExpandedRuleMessageId] = useState<string | null>(null);
+  const [feedbackTarget, setFeedbackTarget] = useState<{
+    message: ChatMessage;
+    rating: FeedbackRating;
+  } | null>(null);
   const scrollRef = useRef<HTMLDivElement | null>(null);
   const hasLoadedStoredMessages = useRef(false);
 
@@ -126,7 +140,7 @@ export function ChatTab({
       top: scrollRef.current.scrollHeight,
       behavior: "smooth",
     });
-  }, [messages, isLoading]);
+  }, [messages.length, isLoading]);
 
   // Shown only while the caller still has own requests; otherwise the own limit is the reason.
   const serviceExhausted =
@@ -225,6 +239,15 @@ export function ChatTab({
     },
     [onRuleCheckResult, onStudyPlan],
   );
+
+  const handleFeedbackSubmitted = useCallback((messageId: string, rating: FeedbackRating) => {
+    setMessages((current) =>
+      current.map((message) =>
+        message.id === messageId ? { ...message, feedback: rating } : message,
+      ),
+    );
+    setFeedbackTarget(null);
+  }, []);
 
   return (
     <Box sx={{ height: "100%", minHeight: 0, display: "flex", flexDirection: "column" }}>
@@ -476,6 +499,38 @@ export function ChatTab({
                       </Collapse>
                     </Box>
                   )}
+                  {!isUser && (
+                    <Stack direction="row" spacing={0.5} sx={{ mt: 0.75, ml: -0.5, alignItems: "center" }}>
+                      {(["up", "down"] as const).map((rating) => {
+                        const isSelected = message.feedback === rating;
+                        const label = rating === "up" ? "Good answer" : "Bad answer";
+                        const Icon =
+                          rating === "up"
+                            ? isSelected ? ThumbUpIcon : ThumbUpOutlinedIcon
+                            : isSelected ? ThumbDownIcon : ThumbDownOutlinedIcon;
+                        return (
+                          <Tooltip key={rating} title={message.feedback ? "" : label}>
+                            <span>
+                              <IconButton
+                                size="small"
+                                aria-label={label}
+                                aria-pressed={isSelected}
+                                disabled={Boolean(message.feedback)}
+                                onClick={() => setFeedbackTarget({ message, rating })}
+                              >
+                                <Icon sx={{ fontSize: 16 }} />
+                              </IconButton>
+                            </span>
+                          </Tooltip>
+                        );
+                      })}
+                      {message.feedback && (
+                        <Typography variant="caption" role="status" sx={{ color: "text.secondary" }}>
+                          Thanks for your feedback
+                        </Typography>
+                      )}
+                    </Stack>
+                  )}
                 </Paper>
               </Box>
             );
@@ -563,6 +618,16 @@ export function ChatTab({
           </Stack>
         )}
       </Box>
+      {feedbackTarget && (
+        <FeedbackDialog
+          rating={feedbackTarget.rating}
+          message={feedbackTarget.message}
+          messages={messages}
+          degree={effectiveDegreeId}
+          onClose={() => setFeedbackTarget(null)}
+          onSubmitted={handleFeedbackSubmitted}
+        />
+      )}
       <ChatErrorDialog
         open={errorDialogOpen}
         message={error ?? DEFAULT_CHAT_ERROR_MESSAGE}

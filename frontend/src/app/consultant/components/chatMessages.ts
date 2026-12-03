@@ -1,5 +1,7 @@
 import type {
   Citation,
+  FeedbackRating,
+  FeedbackRequest,
   MessageType,
   RuleCheckResult,
   StudyPlan,
@@ -16,7 +18,14 @@ export type ChatMessage = {
   citations?: Citation[];
   ruleCheckResult?: RuleCheckResult | null;
   parsedStudyPlan?: StudyPlan | null;
+  /** Set once feedback for this answer was sent. */
+  feedback?: FeedbackRating;
 };
+
+// Keep in sync with the backend's FeedbackRequest limits.
+const FEEDBACK_MAX_TURNS = 4;
+const FEEDBACK_MAX_MESSAGE_LENGTH = 6000;
+const TRANSCRIPT_UPLOAD_PREFIX = "Uploaded transcript: ";
 
 export function createMessageId(): string {
   if (typeof crypto !== "undefined" && "randomUUID" in crypto) {
@@ -76,7 +85,7 @@ export function buildTranscriptChatMessages(
     {
       id: createMessageId(),
       role: "user",
-      content: `Uploaded transcript: ${result.filename}`,
+      content: `${TRANSCRIPT_UPLOAD_PREFIX}${result.filename}`,
     },
     {
       id: createMessageId(),
@@ -88,4 +97,39 @@ export function buildTranscriptChatMessages(
       parsedStudyPlan: result.parsed_study_plan,
     },
   ];
+}
+
+/**
+ * The rated answer plus the turns before it, capped to what the backend accepts.
+ * Uploaded file names are removed because they often contain a student's name.
+ */
+export function buildFeedbackConversation(
+  messages: ChatMessage[],
+  ratedMessageId: string,
+): FeedbackRequest["conversation"] {
+  const ratedIndex = messages.findIndex((message) => message.id === ratedMessageId);
+  let start = ratedIndex;
+  for (let turns = 0; start > 0 && turns < FEEDBACK_MAX_TURNS; ) {
+    start -= 1;
+    if (messages[start].role === "user") {
+      turns += 1;
+    }
+  }
+
+  const fileNames = messages
+    .filter(
+      (message) => message.role === "user" && message.content.startsWith(TRANSCRIPT_UPLOAD_PREFIX),
+    )
+    .map((message) => message.content.slice(TRANSCRIPT_UPLOAD_PREFIX.length))
+    .filter((fileName) => fileName.length > 0);
+
+  return messages
+    .slice(start, ratedIndex + 1)
+    .slice(-FEEDBACK_MAX_TURNS * 2)
+    .map((message) => ({
+      role: message.role,
+      content: fileNames
+        .reduce((text, fileName) => text.replaceAll(fileName, "[file name removed]"), message.content)
+        .slice(0, FEEDBACK_MAX_MESSAGE_LENGTH),
+    }));
 }

@@ -8,12 +8,14 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.routes import (
     course_offerings_router,
     degrees_router,
+    feedback_router,
     health_router,
     program_rules_router,
     session_router,
     tracing_router,
     usage_router,
 )
+from app.services.feedback_service import exclude_feedback_from_access_log
 from app.services.ssh_manager import SSHManager
 from app.settings import settings
 
@@ -40,6 +42,9 @@ async def lifespan(app: FastAPI):
             logger.exception("Failed to start SSH tunnel")
 
     logger.info("Active model: %s", settings.active_model_name())
+
+    # After uvicorn has configured its loggers.
+    exclude_feedback_from_access_log()
 
     yield
 
@@ -73,6 +78,7 @@ app.include_router(program_rules_router)
 app.include_router(course_offerings_router)
 app.include_router(degrees_router)
 app.include_router(usage_router)
+app.include_router(feedback_router)
 app.include_router(tracing_router)
 app.include_router(health_router)
 

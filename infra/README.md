@@ -7,7 +7,7 @@ Azure Storage static website -> static frontend/out
 Azure Container Apps  -> backend image from ACR
 Azure Key Vault       -> AcademicCloud API key
 Managed identity      -> ACRPull + Key Vault Secrets User
-Log Analytics         -> Container Apps logs
+Log Analytics         -> Container Apps logs and answer feedback (30 days)
 ```
 
 Terraform owns infrastructure. GitHub Actions will later own application builds

@@ -53,6 +53,12 @@ class Settings(BaseModel):
         INACTIVITY_TTL_SECONDS: int = int(os.getenv("SESSION_INACTIVITY_TTL_SECONDS", "172800"))
         CLEANUP_INTERVAL_SECONDS: int = int(os.getenv("SESSION_CLEANUP_INTERVAL_SECONDS", "300"))
 
+    class Feedback(BaseModel):
+        """Answer feedback limits; entries go to stdout (Log Analytics in Azure)."""
+
+        DAILY_GLOBAL_LIMIT: int = int(os.getenv("FEEDBACK_DAILY_GLOBAL_LIMIT", "200"))
+        DAILY_USER_LIMIT: int = int(os.getenv("FEEDBACK_DAILY_USER_LIMIT", "20"))
+
     class AcademicCloud(BaseModel):
         BASE_URL: str = os.getenv("ACADEMICCLOUD_BASE_URL", "https://chat-ai.academiccloud.de/v1")
         API_KEY: str = os.getenv("ACADEMICCLOUD_API_KEY", "")
@@ -103,6 +109,7 @@ class Settings(BaseModel):
     LLM: Llm = Llm()
     QUOTA: Quota = Quota()
     SESSIONS: Sessions = Sessions()
+    FEEDBACK: Feedback = Feedback()
     ACADEMICCLOUD: AcademicCloud = AcademicCloud()
     FU_OLLAMA: FuOllama = FuOllama()
     LOCAL_OLLAMA: LocalOllama = LocalOllama()

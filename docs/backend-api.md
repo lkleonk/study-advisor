@@ -12,6 +12,7 @@ GET  /api/degrees
 GET  /api/program-rules?degree=<degree_id>
 GET  /api/course-offerings?degree=<degree_id>
 GET  /api/usage
+POST /api/feedback                      # rate one assistant answer; 204
 POST /api/tracing/reinit                # dev: rotate the WizardFlow trace file
 POST /api/sessions                      # optional body {"degree": "<degree_id>"}
 DELETE /api/sessions/{session_id}
@@ -104,6 +105,50 @@ opted-out requests or a disabled process-wide tracer yield an empty ID.
 `node_scope()` selects a disabled SDK client for empty IDs, so the same node
 code runs without recording payloads or changing the shared tracer. Workflow
 context exit finalizes enabled requests, including failures.
+
+## Answer feedback
+
+`POST /api/feedback` takes `rating` (`up`/`down`), a required `reason`, an
+optional `comment` (required for `other`), `degree`, `message_type`, and the
+client-sent `conversation`: the rated answer last, at most 4 turns / 8 messages,
+matching the answer composer's default history. It is empty when the user turns
+off "Include chat". No IP or session id is stored.
+It uses neither the LLM nor the chat allowance; `feedback_quota` applies separate
+per-IP and global daily limits (429 `feedback_limit_reached`, no
+`X-RateLimit-*` headers).
+
+`services/feedback_service.py` writes JSON lines to stdout: one `answer_feedback`
+summary and one `answer_feedback_message` per message, linked by `feedback_id`.
+Messages are capped so that no line is split by the container runtime. Feedback
+requests are left out of the uvicorn access log, which records IPs. Container Apps
+ships stdout to Log Analytics; the workspace retention (30 days in
+`infra/main.tf`) deletes it. The privacy page and dialog state this period: change
+them together. Delivery is not confirmed, so a 204 does not guarantee the row
+reached Log Analytics.
+
+Review in the Azure Portal (Log Analytics workspace, Logs):
+
+```kusto
+let rows = ContainerAppConsoleLogs_CL
+| where Log_s startswith '{"event": "answer_feedback'
+| extend f = parse_json(Log_s);
+rows
+| where tostring(f.event) == "answer_feedback"
+| project TimeGenerated, id = tostring(f.feedback_id), rating = tostring(f.rating),
+    reason = tostring(f.reason), comment = tostring(f.comment),
+    degree = tostring(f.degree), message_type = tostring(f.message_type),
+    model = tostring(f.model), revision = tostring(f.revision)
+| join kind=leftouter (
+    rows
+    | where tostring(f.event) == "answer_feedback_message"
+    | project id = tostring(f.feedback_id), index = toint(f.index),
+        line = strcat(tostring(f.role), ": ", tostring(f.content))
+    | order by id asc, index asc
+    | summarize conversation = strcat_array(make_list(line), "\n\n") by id
+) on id
+| project-away id1
+| order by TimeGenerated desc
+```
 
 ## Session lifecycle
 

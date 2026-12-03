@@ -2,6 +2,7 @@ import type {
   ApiErrorDetail,
   CourseOfferingsCatalogue,
   DegreeInfo,
+  FeedbackRequest,
   HealthResponse,
   ModelReply,
   ProgramRulesCatalogue,
@@ -182,6 +183,13 @@ export async function sendMessage(
   return requestJsonWithMetadata<ModelReply>(`/api/sessions/${sessionId}/message`, {
     method: "POST",
     body: JSON.stringify({ content, tracing_enabled: tracingEnabled }),
+  });
+}
+
+export async function sendFeedback(feedback: FeedbackRequest): Promise<void> {
+  await requestJson<null>("/api/feedback", {
+    method: "POST",
+    body: JSON.stringify(feedback),
   });
 }
 

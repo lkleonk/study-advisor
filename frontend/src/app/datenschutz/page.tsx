@@ -18,7 +18,7 @@ export default function DatenschutzPage() {
     <LegalPageShell
       eyebrow="Datenschutz"
       title="Datenschutzerklärung"
-      lead="Diese Datenschutzerklärung erläutert die Verarbeitung personenbezogener Daten bei der Nutzung von Modulio. Stand: 8. Oktober 2026."
+      lead="Diese Datenschutzerklärung erläutert die Verarbeitung personenbezogener Daten bei der Nutzung von Modulio. Stand: 3. Dezember 2026."
     >
       {!isLegalContactConfigured && <LegalConfigurationNotice />}
 
@@ -116,19 +116,42 @@ export default function DatenschutzPage() {
         </p>
       </LegalSection>
 
-      <LegalSection title="7. Diagnosedaten">
+      <LegalSection title="7. Diagnosedaten und Bewertungen">
         <p>
           Modulio zeichnet keine Gesprächsinhalte zu Diagnosezwecken auf. Chatnachrichten,
           Modellantworten und hochgeladene Dokumente werden nicht in Diagnose- oder
-          Trace-Dateien gespeichert.
+          Trace-Dateien gespeichert. Davon ausgenommen sind Chatauszüge, die Sie selbst mit einer
+          Bewertung absenden.
+        </p>
+        <p>
+          Wenn Sie eine Antwort bewerten und „Send feedback“ wählen, speichern wir die Bewertung,
+          den Grund, Ihren optionalen Kommentar sowie Studiengang, Nachrichtentyp, Sprachmodell,
+          Programmversion und Zeitpunkt. Ist „Include chat“ ausgewählt (Voreinstellung), speichern
+          wir zusätzlich die bewertete Antwort und bis zu drei vorherige Gesprächsrunden. Wenn Sie
+          die Auswahl entfernen, wird kein Chatauszug übermittelt. Den übermittelten Chatauszug können Sie vor dem Absenden ansehen. IP-Adresse
+          und Sitzungs-ID werden nicht mit der Bewertung gespeichert; die IP-Adresse wird nur für
+          ein tägliches Bewertungslimit im Arbeitsspeicher gezählt. Namen hochgeladener Dateien
+          werden aus dem Chatauszug entfernt.
+        </p>
+        <p>
+          Die Bewertung ist freiwillig. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser
+          berechtigtes Interesse besteht darin, fehlerhafte oder unklare Antworten nachzuvollziehen
+          und die Beratung zu verbessern. Die Daten werden in Microsoft Azure Log Analytics (siehe
+          Abschnitt 8) gespeichert und nach 30 Tagen automatisch gelöscht.
+        </p>
+        <p>
+          <strong>Widerspruchsrecht:</strong> Sie können der Verarbeitung aus Gründen, die sich aus
+          Ihrer besonderen Situation ergeben, jederzeit über die oben genannte Kontaktadresse
+          widersprechen. Da Bewertungen keinem Nutzer zugeordnet sind, benötigen wir zum Auffinden
+          den ungefähren Zeitpunkt und den Inhalt der Bewertung.
         </p>
       </LegalSection>
 
       <LegalSection title="8. Empfänger und Auftragsverarbeiter">
         <ul>
           <li>
-            <strong>Microsoft Azure</strong> (Microsoft) für Hosting, Backend-Dienst und
-            Protokollierung. Die Server stehen in der Schweiz (Azure-Region Schweiz Nord,
+            <strong>Microsoft Azure</strong> (Microsoft) für Hosting, Backend-Dienst,
+            Protokollierung und Speicherung von Bewertungen. Die Server stehen in der Schweiz (Azure-Region Schweiz Nord,
             Zürich). Für die Schweiz besteht ein Angemessenheitsbeschluss der EU-Kommission.
           </li>
           <li>
