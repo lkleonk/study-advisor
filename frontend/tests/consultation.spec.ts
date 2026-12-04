@@ -129,8 +129,8 @@ test("a student can choose a degree and receive a chat reply", async ({ page }) 
   // The footer's About us opens the project description.
   await page.getByRole("button", { name: "About us" }).click();
   const about = page.getByRole("dialog", { name: "About us" });
-  await expect(about.getByRole("link", { name: "GitHub: om3re" }))
-    .toHaveAttribute("href", "https://github.com/om3re");
+  await expect(about.getByRole("link", { name: "GitHub: 0m3re" }))
+    .toHaveAttribute("href", "https://github.com/0m3re");
   await about.getByRole("button", { name: "Close" }).click();
   await expect(about).toHaveCount(0);
   expect(sentFeedback).toMatchObject({ rating: "up", reason: "helpful", conversation: [] });

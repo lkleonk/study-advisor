@@ -13,7 +13,7 @@ import Typography from "@mui/material/Typography";
 // name is shown by GitHub handle only.
 const AUTHORS: { name?: string; github: string }[] = [
   { name: "Leon Koch", github: "lkleonk" },
-  { github: "om3re" },
+  { github: "0m3re" },
 ];
 
 type AboutDialogProps = {
