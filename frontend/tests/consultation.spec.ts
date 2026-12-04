@@ -125,5 +125,13 @@ test("a student can choose a degree and receive a chat reply", async ({ page }) 
   await expect(page.getByRole("button", { name: "Show what is sent" })).toHaveCount(0);
   await send.click();
   await expect(page.getByText("Thanks for your feedback")).toHaveCount(2);
+
+  // The footer's About us opens the project description.
+  await page.getByRole("button", { name: "About us" }).click();
+  const about = page.getByRole("dialog", { name: "About us" });
+  await expect(about.getByRole("link", { name: "GitHub: om3re" }))
+    .toHaveAttribute("href", "https://github.com/om3re");
+  await about.getByRole("button", { name: "Close" }).click();
+  await expect(about).toHaveCount(0);
   expect(sentFeedback).toMatchObject({ rating: "up", reason: "helpful", conversation: [] });
 });

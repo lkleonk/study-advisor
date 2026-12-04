@@ -22,6 +22,7 @@ import { useUsage } from "@/context/UsageContext";
 import { deleteSession } from "@/services/api";
 import type { DegreeInfo, RuleCheckResult, StudyPlan, UsageResponse } from "@/types/api";
 
+import { AboutDialog } from "./AboutDialog";
 import { ChatTab } from "./ChatTab";
 import { ChatExportDialog } from "./ChatExportDialog";
 import { downloadChat, type ChatExportFormat } from "./chatExport";
@@ -108,6 +109,7 @@ export function ConsultantShell() {
   const [usagePreviewDialogOpen, setUsagePreviewDialogOpen] = useState(false);
   const [failedChatPreviewOpen, setFailedChatPreviewOpen] = useState(false);
   const [welcomeOpen, setWelcomeOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const [welcomeChecked, setWelcomeChecked] = useState(false);
   const [lowRequestWarningOpen, setLowRequestWarningOpen] = useState(false);
   const [quotaExhaustedOpen, setQuotaExhaustedOpen] = useState(false);
@@ -528,6 +530,19 @@ export function ConsultantShell() {
             "& a": { whiteSpace: "nowrap" },
           }}
         >
+          <Link
+            component="button"
+            type="button"
+            onClick={() => setAboutOpen(true)}
+            color="inherit"
+            underline="hover"
+            sx={{ fontSize: "inherit", verticalAlign: "baseline" }}
+          >
+            About us
+          </Link>
+          <Box component="span" aria-hidden sx={{ opacity: 0.55 }}>
+            /
+          </Box>
           <Link component={NextLink} href="/impressum" color="inherit" underline="hover">
             Impressum
           </Link>
@@ -563,6 +578,7 @@ export function ConsultantShell() {
           </Link>
         </Box>
       </Box>
+      <AboutDialog open={aboutOpen} onClose={() => setAboutOpen(false)} />
       <WelcomeDialog
         open={welcomeOpen}
         onClose={closeWelcome}

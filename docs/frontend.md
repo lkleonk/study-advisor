@@ -192,6 +192,13 @@ are disabled while exhausted, the placeholder shows the reset time, and a line
 under the input ("Continue in your own AI assistant") reopens the dialog. The
 read-only Course Registry and Degree Rules tabs stay usable throughout.
 
+## Footer
+
+The footer links About us (a dialog naming the two student authors by name or GitHub handle, stating that
+Modulio is non-commercial and unofficial), Impressum, Datenschutz, GitHub, and
+WizardFlow. Author names are in `AboutDialog.tsx`; the Impressum address comes
+from build-time `NEXT_PUBLIC_LEGAL_*` values.
+
 ## Answer Feedback
 
 Every assistant bubble has thumbs up/down buttons. Either opens `FeedbackDialog`,
